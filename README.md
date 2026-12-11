@@ -1,110 +1,32 @@
-<div align="center">
+# 👋 Hi, I'm Fabio Guelfi
 
-# 👋 Hi there, I'm Fabio Guelfi
+**Robotics Software Engineer** — MSc in Robotics Engineering, University of Genoa (110/110 with honours)
 
-</div>
+I build algorithms and software for autonomous systems: guidance, navigation and control, state estimation and sensor fusion, ROS-based autonomy, planning, and robot manipulation/control. I like taking methods from simulation towards physical robot platforms.
 
-<p align="center">
-  <img align="right" src="https://github.com/fabiogueunige/fabiogueunige/blob/images/LOGO-universita-GENOVA.png" alt="Genoa University Logo" width="150" height="150">
-</p>
+## Featured projects
 
-### 🎓 DIBRIS - University of Genoa
+- **[TerrainFollowingThesis](https://github.com/fabioguelphs/TerrainFollowingThesis)** — MSc thesis: 6-DOF AUV terrain following in MATLAB, with multi-rate EKF sensor fusion (AHRS/DVL/pressure/echo sounders), terrain estimation, sensor-placement optimisation and adaptive control for seabed inspection.
+- **[rob_nav2](https://github.com/fabioguelphs/rob_nav2)** — Team ROS 2 project: SLAM + Nav2 navigation with PDDL/PlanSys2 task planning (C++ planner/action nodes).
+- **[Cooperative](https://github.com/fabioguelphs/Cooperative)** — Team project on cooperative and bimanual manipulation with task-priority inverse kinematics (iCAT/TPIK), constraints and path following (MATLAB/PyBullet).
+- **[ros_rt1](https://github.com/fabioguelphs/ros_rt1)** — ROS 1 actions/services for goal-directed robot navigation in simulation.
+- **[DroneSim2D](https://github.com/fabioguelphs/DroneSim2D)** — Multi-process C drone simulator with socket/pipe IPC and watchdog supervision (pair project).
+- **[AIntelligence](https://github.com/fabioguelphs/AIntelligence)** — PDDL planning, reinforcement learning and DNN coursework for robotics.
 
-### 🤖 Robotics Engineering Student 
-
-### ⚙️ I love everything that moves - even more if it’s powered.
-
-<br clear="right"/>
-
-<div align="center">
-  
-## 📚 About Me
-
-</div>
-
-### Who I am
-
-I'm a **[Robotics Engineering](https://corsi.unige.it/corsi/10635)** student at the University of Genoa, passionate about programming and technology. This is my university GitHub profile where I share academic projects, labs, and assignments.  
-[in progress...]
-
-### 📫 Connect With Me
-
-
-<!-- ✏️ EDIT HERE: Add your contact links (LinkedIn, Email, etc.) -->
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Fabio_Guelfi-0077B5?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/fabio-guelfi)
-
-
-### 💻 Tech Stack
+## Tech stack
 
 ```text
-
-Languages:  C/C++ | Python | Matlab | Java | JavaScript 
-
-Databases:  Microsoft SQL Server
-Tools:      Git | VS Code
-
-Focus:      Robotics | Automation | Software Development
-
+Languages:  Python | C | C++ | MATLAB/Simulink
+Robotics:   ROS 2 | ROS 1 | Nav2 | SLAM | PDDL/PlanSys2 | PyBullet | Gazebo/RViz
+Estimation: Kalman/EKF sensor fusion | GNC | 6-DOF control
+AI/Vision:  PyTorch | TensorFlow | OpenCV | Reinforcement learning
+Tools:      Linux | Git | Docker | TCP/UDP sockets | Embedded C (XC16/MPLAB)
 ```
 
-### 🚀 Current Focus
+## Interests
 
+Autonomous systems, underwater robotics, physical AI and robot learning, humanoid robotics, and estimation/control for robots that have to work in the real world.
 
-- 🔭 Currently working on: **[Advanced AUV Motion Control and Terrain Following for Automatic Seabed Inspection](https://github.com/fabiogueunige/TerrainFollowingThesis.git)**
+## Connect
 
-- 🌱 Learning: **[in progress]**
-
-- 📚 Studying: **[in progress]**
-
-
-### 🎯 Goals
-
-
-- 🔧 Develop advanced skills in robotics and automation
-
-- 📊 Master algorithms and data structures
-
-- 🤝 Contribute to open source projects
-
-- 🌱 Continuous growth in software engineering
-
-
-### 📂 Online Repositories
-
-#### 🎓 Thesis Work
-
-- [Terrain Following Thesis](https://github.com/fabiogueunige/TerrainFollowingThesis) → Advanced AUV motion control and terrain following for seabed inspection
-
-#### 🎛️ Advanced Control
-
-- [Cooperative Robotics](https://github.com/fabiogueunige/Cooperative.git) → Advanced robotics control implementations for cooperative manipulation tasks using Task Priority Inverse Kinematics (TPIK) algorithms
-- [Robot Dynamics](https://github.com/fabiogueunige/RobotDynamics.git) → A comprehensive collection of robot dynamics simulations and control implementations using MATLAB/Simulink
-- [Modelling control of manipulators](https://github.com/nikiture/MCM_assignment_1.git) → A comprehensive collection of robot kinematics simulations and control implementations using MATLAB
-
-#### 💾 Embedded Systems
-
-- [Embedded Systems](https://github.com/fabiogueunige/EmbeddedSys.git) → A collection of MPLAB X projects for Microchip 16‑bit MCUs (XC16), covering core embedded topics: timers, interrupts, UART, ADC, PWM, SPI, cooperative scheduling, and parsing
-
-#### 🧠 AI & Computer Vision
-
-- [Artificial Intelligence](https://github.com/fabiogueunige/AIntelligence.git) → A comprehensive repository for Artificial Intelligence in Robotics, featuring implementations of DNN, automated planning algorithms, and reinforcement learning techniques
-- [Computer Vision](https://github.com/fabiogueunige/CVision.git) → Laboratory implementations developed in MATLAB, covering fundamental to advanced topics in image processing, feature detection, stereo vision, and motion analysis
-
-#### 💻 Software Development & Robotics
-
-- [Drone Simulator](https://github.com/fabiogueunige/DroneSim2D.git) → This project consists of a drone operation interactive simulator with master and child processes, watchdog, and socket communication
-- [SLAM Navigation ROS2](https://github.com/fabiogueunige/rob_nav2.git) → Advanced guidance and SLAM localization with PDDL decision planner package in ROS2
-- [Navigation ROS1](https://github.com/fabiogueunige/ros_rt1.git) → Simulates the movement of a robot in a 3D world environment, generating and deleting position goals
-- [Python Simulator](https://github.com/fabiogueunige/RT1_Assignment1.git) → This project consists of moving a robot to collect all tokens in the space and group them together in a 2D environment
-- [Java market game](https://github.com/Fabbio0/MarketGame.git) → Game project for a bigger app on android developed with Java and libGdx
-
-#### 🏥 Signal Analysis
-
-- [Biomedical](https://github.com/fabiogueunige/biomedical.git) → A collection of biomedical robotics and biomedical signal processing focusing on three main areas: EMG signal processing, EEG analysis, and haptic robotics with the Phantom Omni device
-
----
-
-### ⚠️ Disclaimer
-
-Some README sections and code comments were generated with GitHub Copilot and may contain mistakes.
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Fabio_Guelfi-0077B5?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/fabio-guelfi)
